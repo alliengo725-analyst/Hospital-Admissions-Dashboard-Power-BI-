@@ -1,0 +1,301 @@
+PatientID,FirstName,LastName,Age,Gender,State,InsuranceType,PrimaryCondition
+P1001,Andrew,Williams,62,Female,FL,Medicare,Diabetes
+P1002,Emily,Miller,46,Female,FL,Medicare,Hypertension
+P1003,James,Harris,92,Male,FL,Medicaid,COPD
+P1004,Michael,Williams,21,Male,NY,Medicare,Arthritis
+P1005,Anthony,Williams,67,Male,IL,Private,Diabetes
+P1006,John,Perez,85,Male,PA,Medicare,Diabetes
+P1007,Sarah,Anderson,30,Female,FL,Private,Kidney Disease
+P1008,Robert,Martin,82,Female,OH,Medicaid,COPD
+P1009,Daniel,Clark,60,Female,MI,Medicaid,Asthma
+P1010,Joshua,Lewis,47,Male,GA,Medicare,Asthma
+P1011,Elizabeth,Rodriguez,86,Male,GA,Private,None
+P1012,Lisa,Davis,80,Male,PA,Medicaid,Kidney Disease
+P1013,Margaret,Martin,50,Female,TX,Medicare,Heart Disease
+P1014,Linda,Perez,83,Male,NC,Medicare,Hypertension
+P1015,Sandra,Smith,69,Male,TX,Medicare,Heart Disease
+P1016,Paul,Martin,34,Female,NC,Private,COPD
+P1017,Linda,Robinson,55,Female,PA,Medicare,Hypertension
+P1018,Jennifer,White,47,Male,FL,Medicare,Diabetes
+P1019,Thomas,Taylor,63,Female,CA,Private,Heart Disease
+P1020,Donald,Lewis,58,Female,NY,Medicaid,Arthritis
+P1021,Michelle,Davis,60,Female,TX,Medicare,Asthma
+P1022,Nancy,Williams,85,Female,FL,Medicare,Hypertension
+P1023,Jessica,Sanchez,87,Male,FL,Medicaid,None
+P1024,Matthew,Wilson,61,Female,TX,Medicare,Kidney Disease
+P1025,Michael,Davis,48,Female,IL,Medicaid,Arthritis
+P1026,Jessica,Ramirez,73,Female,GA,Medicare,None
+P1027,Jennifer,Robinson,80,Female,IL,Private,Hypertension
+P1028,William,Gonzalez,76,Male,FL,Private,Hypertension
+P1029,Elizabeth,Miller,1,Male,MI,Medicare,None
+P1030,Paul,Robinson,48,Female,OH,Medicare,None
+P1031,Jessica,Gonzalez,77,Female,CA,Medicare,Diabetes
+P1032,Mark,Perez,16,Female,PA,Medicaid,Diabetes
+P1033,Jessica,Rodriguez,65,Male,FL,Private,Arthritis
+P1034,James,Anderson,86,Male,MI,Medicare,Diabetes
+P1035,David,Robinson,80,Female,TX,Medicaid,COPD
+P1036,Andrew,Thompson,45,Female,OH,Medicare,None
+P1037,David,Rodriguez,39,Female,NC,Medicare,Diabetes
+P1038,Nancy,Miller,15,Female,NY,Medicare,Asthma
+P1039,Jennifer,Lee,88,Male,NC,Medicaid,Hypertension
+P1040,Thomas,Garcia,55,Female,IL,Medicare,Heart Disease
+P1041,Andrew,Johnson,72,Female,TX,Medicare,Heart Disease
+P1042,John,Lewis,54,Male,CA,Medicare,Arthritis
+P1043,Dorothy,White,60,Female,OH,Private,Kidney Disease
+P1044,Mark,Smith,20,Female,CA,Uninsured,Heart Disease
+P1045,Sarah,Garcia,23,Male,GA,Private,Asthma
+P1046,Matthew,Martinez,47,Male,FL,Medicare,None
+P1047,Sarah,Lopez,87,Female,GA,Medicare,Diabetes
+P1048,Barbara,Jackson,88,Male,IL,Medicare,COPD
+P1049,Margaret,Martin,83,Male,OH,Private,Arthritis
+P1050,James,Taylor,81,Female,NY,Medicare,Kidney Disease
+P1051,Dorothy,Hernandez,69,Female,OH,Medicaid,Arthritis
+P1052,Daniel,Gonzalez,85,Male,NC,Medicare,Kidney Disease
+P1053,Barbara,Martin,53,Female,GA,Private,Kidney Disease
+P1054,Michelle,Martin,80,Female,NY,Medicare,Kidney Disease
+P1055,Jennifer,Martinez,73,Male,FL,Medicaid,Heart Disease
+P1056,Karen,Davis,66,Male,TX,Private,Asthma
+P1057,Sandra,Wilson,47,Female,MI,Private,Diabetes
+P1058,James,Lewis,89,Male,MI,Medicaid,Heart Disease
+P1059,Patricia,Moore,14,Female,CA,Private,None
+P1060,Kimberly,Moore,32,Female,MI,Medicare,None
+P1061,Steven,Anderson,73,Male,NC,Medicaid,Heart Disease
+P1062,Sarah,Anderson,34,Male,NC,Medicaid,Asthma
+P1063,David,Jones,10,Female,NY,Medicare,Diabetes
+P1064,Andrew,Anderson,54,Female,TX,Medicaid,Arthritis
+P1065,Joshua,Gonzalez,71,Male,PA,Uninsured,Hypertension
+P1066,Andrew,White,67,Male,GA,Private,Kidney Disease
+P1067,Ashley,Smith,70,Female,MI,Medicare,Kidney Disease
+P1068,Dorothy,Moore,88,Male,CA,Private,Heart Disease
+P1069,Sandra,Garcia,4,Female,TX,Private,Heart Disease
+P1070,Sarah,Harris,65,Female,MI,Medicare,Kidney Disease
+P1071,Matthew,Davis,50,Male,IL,Private,Hypertension
+P1072,Mary,Martin,86,Female,IL,Uninsured,Asthma
+P1073,Thomas,Harris,75,Female,PA,Uninsured,None
+P1074,Michelle,Smith,83,Female,CA,Uninsured,Diabetes
+P1075,Michael,Thompson,69,Male,FL,Medicare,Asthma
+P1076,Andrew,Wilson,39,Female,PA,Private,Arthritis
+P1077,Michael,Wilson,77,Male,IL,Private,None
+P1078,Dorothy,Sanchez,47,Male,CA,Medicaid,COPD
+P1079,Daniel,Ramirez,69,Male,GA,Private,COPD
+P1080,Sandra,Jackson,32,Female,NY,Private,Asthma
+P1081,Barbara,Thomas,79,Male,IL,Medicaid,Arthritis
+P1082,Emily,Smith,61,Male,NY,Private,COPD
+P1083,Emily,Harris,67,Female,FL,Private,None
+P1084,Charles,Davis,31,Male,MI,Private,Diabetes
+P1085,Margaret,White,52,Male,PA,Medicaid,Arthritis
+P1086,Linda,White,89,Male,NY,Medicare,Asthma
+P1087,Sarah,White,79,Female,FL,Medicare,None
+P1088,Joseph,Lopez,76,Male,TX,Private,COPD
+P1089,Emily,Martinez,79,Female,NY,Medicare,Hypertension
+P1090,Steven,Thomas,90,Male,TX,Private,COPD
+P1091,Betty,Thomas,48,Male,MI,Medicare,Diabetes
+P1092,Jennifer,Davis,88,Female,CA,Medicare,COPD
+P1093,Karen,Ramirez,71,Female,NC,Medicaid,None
+P1094,Susan,Lee,76,Male,PA,Private,Diabetes
+P1095,William,Smith,50,Female,FL,Medicare,Diabetes
+P1096,Charles,Thompson,83,Male,NY,Medicare,COPD
+P1097,Margaret,Brown,59,Male,PA,Private,Asthma
+P1098,Karen,Martin,54,Male,CA,Medicare,Heart Disease
+P1099,Betty,Rodriguez,73,Male,TX,Medicaid,COPD
+P1100,Daniel,Martin,73,Female,PA,Medicare,Kidney Disease
+P1101,Steven,Taylor,59,Female,NY,Medicaid,Heart Disease
+P1102,Jennifer,Thomas,62,Female,PA,Medicaid,None
+P1103,Charles,Perez,65,Female,CA,Medicare,None
+P1104,Daniel,Brown,52,Female,MI,Medicare,COPD
+P1105,Richard,Taylor,52,Female,NC,Medicaid,Hypertension
+P1106,Sarah,Moore,47,Male,MI,Private,Asthma
+P1107,William,Martinez,17,Male,MI,Medicare,Asthma
+P1108,Sandra,Brown,71,Female,FL,Uninsured,Diabetes
+P1109,Mark,Clark,83,Male,NY,Medicaid,COPD
+P1110,Richard,Robinson,62,Female,MI,Medicaid,Kidney Disease
+P1111,Nancy,Robinson,53,Female,NY,Private,Kidney Disease
+P1112,Elizabeth,Anderson,45,Male,NY,Private,None
+P1113,Jessica,Jackson,66,Male,MI,Uninsured,Asthma
+P1114,Anthony,Perez,71,Female,OH,Private,Kidney Disease
+P1115,Michael,Ramirez,84,Male,IL,Medicare,Arthritis
+P1116,Robert,Thomas,74,Female,CA,Medicaid,Heart Disease
+P1117,Daniel,Lee,89,Male,TX,Private,Kidney Disease
+P1118,Jessica,Lee,92,Male,NC,Medicare,Diabetes
+P1119,Michael,Anderson,88,Female,TX,Medicaid,Diabetes
+P1120,Charles,Lopez,22,Female,IL,Medicare,Hypertension
+P1121,William,Garcia,60,Male,PA,Private,Heart Disease
+P1122,Michelle,Jones,11,Male,PA,Private,None
+P1123,Charles,Perez,61,Male,NY,Private,None
+P1124,Thomas,Anderson,73,Male,PA,Medicare,Kidney Disease
+P1125,Joshua,Martinez,69,Male,TX,Medicare,Arthritis
+P1126,Kevin,White,87,Male,NY,Medicare,Hypertension
+P1127,Joseph,Lee,64,Male,FL,Private,Arthritis
+P1128,Karen,Sanchez,25,Female,TX,Private,Hypertension
+P1129,Mark,Garcia,68,Female,TX,Private,Arthritis
+P1130,William,Rodriguez,79,Male,NC,Medicaid,COPD
+P1131,Robert,Jones,62,Male,OH,Private,None
+P1132,James,Rodriguez,29,Male,NC,Medicaid,Kidney Disease
+P1133,Michael,Perez,68,Male,PA,Medicaid,Arthritis
+P1134,Sandra,Robinson,84,Male,PA,Medicare,Diabetes
+P1135,Karen,Thomas,71,Female,CA,Medicare,Hypertension
+P1136,Michelle,White,79,Female,GA,Medicaid,Kidney Disease
+P1137,John,Thompson,20,Female,MI,Private,COPD
+P1138,Andrew,Lewis,73,Female,OH,Medicare,Arthritis
+P1139,Jennifer,Perez,70,Male,FL,Uninsured,None
+P1140,David,Sanchez,28,Female,IL,Private,Asthma
+P1141,Nancy,Harris,80,Female,PA,Medicare,Asthma
+P1142,David,Moore,19,Female,NY,Private,Heart Disease
+P1143,Jessica,Jackson,33,Female,IL,Medicare,Arthritis
+P1144,Robert,Thomas,61,Female,CA,Private,Diabetes
+P1145,Kimberly,Martinez,58,Female,MI,Medicaid,Hypertension
+P1146,Margaret,Perez,59,Female,IL,Uninsured,Kidney Disease
+P1147,Robert,Jones,73,Female,TX,Medicare,Heart Disease
+P1148,Sandra,Taylor,36,Male,GA,Uninsured,COPD
+P1149,Margaret,Anderson,89,Female,NC,Private,Asthma
+P1150,Margaret,Hernandez,74,Male,GA,Private,Arthritis
+P1151,Jennifer,Wilson,54,Male,TX,Medicare,Diabetes
+P1152,Linda,Wilson,13,Male,CA,Medicaid,Arthritis
+P1153,Matthew,Brown,46,Male,IL,Uninsured,COPD
+P1154,Emily,Lopez,54,Male,FL,Private,Arthritis
+P1155,Kevin,Robinson,15,Female,GA,Private,Hypertension
+P1156,Nancy,Lopez,85,Male,IL,Medicare,COPD
+P1157,Jennifer,White,54,Male,TX,Medicare,Hypertension
+P1158,Daniel,Harris,71,Male,OH,Medicare,COPD
+P1159,Jennifer,Rodriguez,48,Female,CA,Private,Hypertension
+P1160,Susan,Harris,57,Male,PA,Medicaid,COPD
+P1161,Kimberly,Perez,72,Female,NY,Private,None
+P1162,David,Harris,70,Female,IL,Medicare,Asthma
+P1163,David,Gonzalez,52,Female,MI,Private,Heart Disease
+P1164,Margaret,Smith,69,Male,TX,Medicaid,Hypertension
+P1165,Mark,Martinez,59,Male,PA,Medicaid,Kidney Disease
+P1166,Jennifer,Wilson,65,Female,PA,Medicaid,Arthritis
+P1167,Nancy,Davis,82,Male,NC,Medicare,COPD
+P1168,Matthew,Lopez,43,Female,NC,Private,Asthma
+P1169,Barbara,Martin,83,Female,TX,Medicare,Asthma
+P1170,Sandra,Harris,20,Female,CA,Uninsured,None
+P1171,Daniel,Jones,73,Male,PA,Private,Arthritis
+P1172,Paul,Williams,73,Male,NY,Medicaid,Arthritis
+P1173,Jennifer,Martin,47,Female,OH,Private,Diabetes
+P1174,Daniel,Martin,74,Female,MI,Private,Asthma
+P1175,Jennifer,Taylor,48,Male,TX,Private,Arthritis
+P1176,Lisa,Lopez,60,Male,MI,Medicaid,Heart Disease
+P1177,Emily,Perez,66,Female,OH,Medicare,Diabetes
+P1178,Matthew,Martinez,87,Female,OH,Medicare,Heart Disease
+P1179,Karen,Moore,84,Male,CA,Medicaid,Diabetes
+P1180,Margaret,Taylor,49,Male,CA,Private,Diabetes
+P1181,Richard,Davis,64,Female,FL,Medicare,None
+P1182,Nancy,Lewis,63,Female,NC,Private,Hypertension
+P1183,Donald,Johnson,69,Female,CA,Medicare,Heart Disease
+P1184,Joseph,Moore,60,Male,PA,Medicare,None
+P1185,Sandra,Harris,75,Female,OH,Private,None
+P1186,Thomas,Johnson,37,Male,CA,Private,Heart Disease
+P1187,Jennifer,Harris,68,Female,NC,Private,COPD
+P1188,Donald,Lewis,77,Female,GA,Medicare,Asthma
+P1189,Jessica,Gonzalez,45,Male,IL,Medicaid,Arthritis
+P1190,Elizabeth,Jones,46,Male,TX,Private,Arthritis
+P1191,Jennifer,Smith,75,Female,MI,Medicaid,Hypertension
+P1192,Karen,Brown,54,Male,TX,Private,Asthma
+P1193,Kevin,Moore,85,Male,TX,Medicare,None
+P1194,Dorothy,Lopez,3,Female,CA,Medicare,Hypertension
+P1195,Kimberly,Moore,56,Female,NC,Uninsured,Diabetes
+P1196,Anthony,Lopez,65,Female,GA,Private,Hypertension
+P1197,Michelle,White,33,Male,TX,Medicare,Diabetes
+P1198,Steven,Lee,67,Male,CA,Private,None
+P1199,John,Sanchez,24,Female,MI,Medicare,Asthma
+P1200,Thomas,Johnson,26,Male,NY,Medicaid,None
+P1201,Margaret,Lewis,67,Female,OH,Medicare,Arthritis
+P1202,Ashley,Lopez,52,Male,OH,Uninsured,None
+P1203,Andrew,Martinez,50,Male,TX,Medicaid,Heart Disease
+P1204,William,Thompson,65,Male,NY,Medicaid,Kidney Disease
+P1205,Patricia,Williams,47,Male,PA,Uninsured,COPD
+P1206,Mary,Jones,86,Male,NC,Private,Heart Disease
+P1207,Lisa,Lopez,78,Male,IL,Medicare,Asthma
+P1208,Lisa,Lopez,50,Female,PA,Medicare,None
+P1209,Sarah,Davis,57,Female,NC,Medicaid,Arthritis
+P1210,Thomas,Harris,56,Male,NC,Medicaid,Diabetes
+P1211,Richard,Brown,34,Female,PA,Medicare,None
+P1212,Jennifer,Sanchez,18,Male,CA,Private,None
+P1213,Karen,Ramirez,88,Male,OH,Private,COPD
+P1214,Richard,Sanchez,21,Female,OH,Medicaid,Diabetes
+P1215,Sandra,Sanchez,76,Female,OH,Medicaid,Arthritis
+P1216,Kimberly,Wilson,50,Female,NY,Medicaid,None
+P1217,Donald,Anderson,53,Female,CA,Uninsured,Diabetes
+P1218,Linda,Taylor,53,Female,CA,Medicaid,Hypertension
+P1219,Jennifer,Rodriguez,55,Male,FL,Medicare,COPD
+P1220,Paul,Lee,26,Male,CA,Private,Diabetes
+P1221,Joshua,Johnson,82,Female,CA,Private,Arthritis
+P1222,Dorothy,Lee,86,Male,FL,Private,Kidney Disease
+P1223,Karen,Anderson,85,Male,NY,Medicaid,Kidney Disease
+P1224,Susan,Hernandez,10,Female,MI,Medicaid,None
+P1225,Paul,Moore,65,Male,GA,Medicare,Arthritis
+P1226,Michael,Johnson,74,Female,NY,Medicaid,Heart Disease
+P1227,Daniel,Robinson,38,Male,FL,Uninsured,Heart Disease
+P1228,Ashley,Lewis,74,Female,CA,Medicaid,None
+P1229,Susan,Jackson,50,Male,NC,Medicaid,Asthma
+P1230,Charles,Moore,63,Male,PA,Private,None
+P1231,Betty,Lopez,2,Male,CA,Private,Arthritis
+P1232,Anthony,Taylor,81,Female,OH,Medicaid,Diabetes
+P1233,David,Brown,58,Male,PA,Private,Diabetes
+P1234,Paul,Johnson,66,Male,CA,Medicare,Kidney Disease
+P1235,Daniel,Robinson,66,Male,NC,Medicaid,Heart Disease
+P1236,Joshua,Martinez,70,Male,PA,Medicare,None
+P1237,Michelle,Martinez,61,Male,OH,Private,Kidney Disease
+P1238,Patricia,Jackson,89,Male,NY,Uninsured,Asthma
+P1239,John,Jackson,85,Male,CA,Private,Asthma
+P1240,Susan,Wilson,46,Male,OH,Medicaid,Kidney Disease
+P1241,Emily,Hernandez,65,Male,IL,Private,Asthma
+P1242,Andrew,Lopez,69,Male,CA,Medicaid,Arthritis
+P1243,Sarah,Moore,87,Male,PA,Medicaid,Asthma
+P1244,Daniel,Thomas,64,Male,FL,Private,None
+P1245,Betty,Clark,62,Male,TX,Medicaid,Kidney Disease
+P1246,Matthew,Robinson,45,Female,NY,Medicare,Diabetes
+P1247,Emily,Thompson,57,Male,FL,Medicare,COPD
+P1248,Joseph,Johnson,84,Female,FL,Medicare,Asthma
+P1249,Mark,Lee,75,Female,CA,Medicare,Heart Disease
+P1250,Jennifer,Lee,57,Male,OH,Medicare,Hypertension
+P1251,John,Clark,47,Female,GA,Private,Heart Disease
+P1252,Karen,Jackson,51,Female,NY,Private,Hypertension
+P1253,David,Ramirez,66,Male,MI,Uninsured,None
+P1254,Thomas,Thompson,57,Female,OH,Medicare,None
+P1255,Barbara,Martin,66,Male,PA,Private,Asthma
+P1256,Michael,Garcia,82,Male,NC,Medicare,Kidney Disease
+P1257,Sarah,Hernandez,60,Female,NY,Medicaid,None
+P1258,Patricia,Perez,81,Female,NY,Private,Asthma
+P1259,Linda,Lee,55,Male,NC,Uninsured,COPD
+P1260,Kevin,Lopez,59,Female,CA,Medicaid,None
+P1261,Jessica,Perez,54,Male,NC,Private,Asthma
+P1262,Robert,Robinson,77,Female,NC,Medicaid,Arthritis
+P1263,Daniel,Ramirez,80,Female,PA,Medicaid,Heart Disease
+P1264,Patricia,Anderson,88,Female,PA,Medicaid,None
+P1265,Mary,Gonzalez,74,Female,NC,Medicaid,COPD
+P1266,Matthew,Thompson,33,Female,PA,Medicare,Kidney Disease
+P1267,Barbara,Harris,48,Female,MI,Medicare,Kidney Disease
+P1268,Donald,Ramirez,18,Male,OH,Uninsured,Kidney Disease
+P1269,Kimberly,Jones,88,Female,OH,Medicare,Kidney Disease
+P1270,Andrew,Gonzalez,29,Female,NY,Medicaid,Kidney Disease
+P1271,John,Sanchez,67,Female,NY,Medicare,Diabetes
+P1272,Donald,Martin,46,Female,FL,Medicare,Hypertension
+P1273,Donald,Davis,87,Female,FL,Private,Kidney Disease
+P1274,Joshua,Hernandez,48,Female,NC,Uninsured,Asthma
+P1275,Kimberly,Davis,88,Male,FL,Medicare,Heart Disease
+P1276,Matthew,Lee,48,Female,GA,Medicaid,Hypertension
+P1277,Anthony,Garcia,78,Male,GA,Medicaid,COPD
+P1278,Emily,Wilson,59,Male,CA,Private,Hypertension
+P1279,Jennifer,Robinson,53,Male,FL,Medicare,Arthritis
+P1280,Patricia,Rodriguez,58,Female,NC,Private,Asthma
+P1281,Steven,Miller,49,Female,TX,Medicare,Asthma
+P1282,Steven,Robinson,45,Female,FL,Uninsured,Diabetes
+P1283,Charles,Gonzalez,32,Female,GA,Private,Arthritis
+P1284,Sandra,Brown,67,Male,NY,Medicaid,None
+P1285,John,Jackson,61,Male,FL,Medicaid,Kidney Disease
+P1286,Charles,Jones,29,Female,NY,Medicaid,Kidney Disease
+P1287,Thomas,Harris,69,Female,MI,Medicaid,Arthritis
+P1288,William,Jones,63,Male,MI,Medicare,Arthritis
+P1289,Patricia,Harris,79,Female,NC,Medicare,Diabetes
+P1290,Susan,Taylor,85,Female,TX,Private,Hypertension
+P1291,James,Smith,84,Male,MI,Medicare,Kidney Disease
+P1292,Barbara,Brown,68,Male,IL,Medicaid,Kidney Disease
+P1293,Sarah,Sanchez,60,Female,PA,Medicaid,Arthritis
+P1294,Karen,Perez,70,Male,PA,Medicare,Asthma
+P1295,Emily,Thomas,11,Female,TX,Medicaid,Kidney Disease
+P1296,Nancy,Jackson,8,Female,TX,Medicaid,Kidney Disease
+P1297,Sarah,Johnson,13,Female,FL,Medicare,None
+P1298,Barbara,Robinson,10,Male,NC,Medicaid,Hypertension
+P1299,William,Jackson,58,Female,GA,Uninsured,COPD
+P1300,Jennifer,Taylor,69,Male,GA,Private,Heart Disease
